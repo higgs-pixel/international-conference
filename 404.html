@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Page Not Found</title>
+    <script>
+      // Get the path and other URL components
+      var path = window.location.pathname;
+      var redirect = path + window.location.search + window.location.hash;
+
+      // Redirect the user to the correct URL
+      window.history.replaceState(null, null, '/');
+      window.location.replace(redirect);
+    </script>
+  </head>
+  <body></body>
+</html>
